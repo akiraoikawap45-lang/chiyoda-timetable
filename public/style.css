@@ -460,3 +460,22 @@ footer a {
 #about-dialog p:last-child {
   margin-bottom: 0;
 }
+
+#about-dialog h3 {
+  margin: 20px 0 8px;
+  font-size: 1rem;
+}
+
+#about-dialog h3:first-child {
+  margin-top: 0; /* 【概要】の上は空けない */
+}
+
+/* 使い方の箇条書き */
+.howto {
+  margin: 0 0 16px;
+  padding-left: 1.2em;
+}
+
+.howto li {
+  margin-bottom: 6px;
+}
