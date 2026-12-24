@@ -5,7 +5,7 @@
 // 新しいデータは、次に開いたときに反映される。
 
 // 画面のファイル（index.html・app.js・style.css）を変えたら、この番号を上げる（全ファイルが一度に入れ替わる）
-const CACHE_NAME = "timetable-v8";
+const CACHE_NAME = "timetable-v9";
 
 const STATION_FILES = Array.from({ length: 18 }, (_, i) => `data/C${String(i + 1).padStart(2, "0")}.json`);
 const PRECACHE_FILES = [
@@ -17,6 +17,7 @@ const PRECACHE_FILES = [
   "icons/icon-180.png",
   "icons/icon-192.png",
   "icons/icon-512.png",
+  "icons/icon-maskable-512.png",
   "icons/train-s.png",
   "icons/train-k.png",
   "icons/train-e.png",

@@ -230,6 +230,7 @@ https://api.odpt.org/api/v4/odpt:TrainInformation?odpt:operator=odpt.Operator:To
 ### PWA
 
 - `manifest.json`とService Workerを用意する
+- アプリのアイコン（`public/icons/icon-180.png`・`icon-192.png`・`icon-512.png`・`icon-maskable-512.png`）は、テーマの緑（`#00bb85`）の背景に花の画像（`flower.png`）を中央に置いたもの（2026-12-24）。`maskable`用は、丸く切り抜かれても欠けないように花を小さめにしている
 - 時刻表JSONと画面のファイルをキャッシュし、オフラインでも時刻表を見られるようにする
 - 運行情報はキャッシュしない（オフライン時は取得できない旨を表示）
 
